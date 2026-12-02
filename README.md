@@ -7,86 +7,69 @@ My goal is to grow my knowledge in data science, machine learning, and AI.
 
 ![Codewars](https://www.codewars.com/users/SadmanUddin/badges/small)
 
-### Connect with me
+**Connect with me:**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/sadman-uddin-820042368/)
-[![Instagram](https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/_sadmanuddin)
-[![Facebook](https://img.shields.io/badge/Facebook-181717?style=for-the-badge&logo=facebook&logoColor=1877F2)](https://www.facebook.com/share/1Kt2thG32i/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadman-uddin-820042368/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_sadmanuddin)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/share/1Kt2thG32i/)
 
----
+## Tech Stack
 
-## ⚡ Tech Stack
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 
-#### Programming Languages
+**Data Science & Machine Learning**  
+![NumPy](https://img.shields.io/badge/NumPy-4D77CF?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-7952B3?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge&logo=python&logoColor=3776AB)
-![C#](https://img.shields.io/badge/C%23-181717?style=for-the-badge&logo=dotnet&logoColor=9B59B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![C](https://img.shields.io/badge/C-181717?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C++-181717?style=for-the-badge&logo=c%2B%2B&logoColor=00599C)
-![SQL](https://img.shields.io/badge/SQL-181717?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+**DevOps & Observability**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-#### Data Science & Machine Learning
+**Backend & Frontend Development**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-64748B?style=flat-square&logo=express&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white)
 
-![NumPy](https://img.shields.io/badge/NumPy-181717?style=for-the-badge&logo=numpy&logoColor=4DABCF)
-![Pandas](https://img.shields.io/badge/Pandas-181717?style=for-the-badge&logo=pandas&logoColor=9B59B6)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-181717?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-181717?style=for-the-badge&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-181717?style=for-the-badge&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-181717?style=for-the-badge&logo=jupyter&logoColor=F37626)
-![Anaconda](https://img.shields.io/badge/Anaconda-181717?style=for-the-badge&logo=anaconda&logoColor=44A833)
+**Databases & Cloud**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Convex](https://img.shields.io/badge/Convex-EE342F?style=flat-square&logo=convex&logoColor=white)
+![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-#### DevOps & Observability
+**Security & Testing**  
+![Arcjet](https://img.shields.io/badge/Arcjet-7C3AED?style=flat-square&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-22A06B?style=flat-square&logoColor=white)
 
-![Docker](https://img.shields.io/badge/Docker-181717?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-181717?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
-![Nginx](https://img.shields.io/badge/Nginx-181717?style=for-the-badge&logo=nginx&logoColor=009639)
-![Prometheus](https://img.shields.io/badge/Prometheus-181717?style=for-the-badge&logo=prometheus&logoColor=E6522C)
-![Grafana](https://img.shields.io/badge/Grafana-181717?style=for-the-badge&logo=grafana&logoColor=F46800)
-![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=F05032)
-
-#### Backend Engineering
-
-![Node.js](https://img.shields.io/badge/Node.js-181717?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Express.js](https://img.shields.io/badge/Express.js-181717?style=for-the-badge&logo=express&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-181717?style=for-the-badge&logo=dotnet&logoColor=9B59B6)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-181717?style=for-the-badge&logo=drizzle&logoColor=C5F74F)
-
-#### Frontend Development
-
-![React](https://img.shields.io/badge/React-181717?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-181717?style=for-the-badge&logo=vite&logoColor=646CFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181717?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Axios](https://img.shields.io/badge/Axios-181717?style=for-the-badge&logo=axios&logoColor=9B59B6)
-![HTML5](https://img.shields.io/badge/HTML5-181717?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-181717?style=for-the-badge&logo=css&logoColor=663399)
-
-#### Databases & Cloud
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181717?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Neon](https://img.shields.io/badge/Neon-181717?style=for-the-badge&logo=neon&logoColor=00E599)
-![Supabase](https://img.shields.io/badge/Supabase-181717?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![Firebase](https://img.shields.io/badge/Firebase-181717?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![Convex](https://img.shields.io/badge/Convex-181717?style=for-the-badge&logo=convex&logoColor=EE342F)
-![pgAdmin](https://img.shields.io/badge/pgAdmin-181717?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-181717?style=for-the-badge&logo=mysql&logoColor=4479A1)
-
-#### Security & Testing
-
-![Arcjet](https://img.shields.io/badge/Arcjet-181717?style=for-the-badge&logoColor=white)
-![Supertest](https://img.shields.io/badge/Supertest-181717?style=for-the-badge&logoColor=white)
-
-#### Business Intelligence
-
-![Excel](https://img.shields.io/badge/Excel-181717?style=for-the-badge&logoColor=217346)
-![Power Query](https://img.shields.io/badge/Power_Query-181717?style=for-the-badge&logoColor=F2C811)
-![Power Pivot](https://img.shields.io/badge/Power_Pivot-181717?style=for-the-badge&logoColor=742774)
-
-#### Automation & Other Tools
-
-![n8n](https://img.shields.io/badge/n8n-181717?style=for-the-badge&logo=n8n&logoColor=EA4B71)
-![Arduino](https://img.shields.io/badge/Arduino-181717?style=for-the-badge&logo=arduino&logoColor=00979D)
-![Figma](https://img.shields.io/badge/Figma-181717?style=for-the-badge&logo=figma&logoColor=F24E1E)
-
----
+**Analytics, Automation & Tools**  
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-F2C811?style=flat-square&logoColor=black)
+![Power Pivot](https://img.shields.io/badge/Power_Pivot-742774?style=flat-square&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
